@@ -2,6 +2,10 @@
 name = "sarhash"
 version = "0.1.0"
 edition = "2021"
+description = "Fast password hashing library powered by Rust"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/3sarojbhattarai/sarhash"
 
 [lib]
 name = "sarhash"

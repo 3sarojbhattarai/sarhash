@@ -21,6 +21,10 @@ classifiers = [
     "Topic :: Security :: Cryptography",
 ]
 
+[project.urls]
+Homepage = "https://github.com/3sarojbhattarai/sarhash"
+Repository = "https://github.com/3sarojbhattarai/sarhash"
+
 [project.optional-dependencies]
 dev = [
     "mypy>=1.0",
